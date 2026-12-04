@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Questrial', sans-serif;
+    background: #777;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #fff;
+}
+
+.screen {
+    cursor: pointer;
+    width: 60%;
+    background-color: #000 !important;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.controls {
+    background: #333;
+    color: #fff;
+    width: 60%;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.controls .btn {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.controls .fa-play {
+    color: #28a745;
+}
+
+.controls .fa-stop {
+    color: #dc3545;
+}
+
+.controls .fa-pause {
+    color: #fff;
+}
+
+.controls .timestamp {
+    color: #fff;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* Custom aesthetic */
+
+body {
+    background: linear-gradient(135deg, #fce1ed, #e5d9ff, #fff0dc);
+}
+
+h1 {
+    color: #69445f;
+    letter-spacing: 2px;
+}
+
+.screen {
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    box-shadow: 0 10px 30px rgba(105, 68, 95, 0.2);
+}
+
+.controls {
+    background: #69445f;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    padding: 15px;
+}
+
+.controls .fa-play {
+    color: #ffb6d9;
+}
+
+.controls .fa-stop {
+    color: #e2c5ff;
+}
+
+.controls .fa-pause {
+    color: #ffb6d9;
+}
+
+.controls .btn:hover {
+    transform: scale(1.1);
+}
+
+input[type='range']::-webkit-slider-runnable-track {
+    background: #d9b8df;
+}
+
+input[type='range']:focus::-webkit-slider-runnable-track {
+    background: #e2c5ff;
+}
+
+input[type='range']::-moz-range-track {
+    background: #d9b8df;
+}
